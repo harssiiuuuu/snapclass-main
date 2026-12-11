@@ -1,0 +1,17 @@
+# Utilities
+numpy
+pandas
+
+# Face Recognition
+scikit-learn
+dlib-bin
+git+https://github.com/ageitgey/face_recognition_models  # Face Embeddings / Vectors
+setuptools
+
+supabase   #Database
+bcrypt   #Password hashing
+
+segno  #For qr generation
+pillow  #Preprocessing of images
+
+streamlit #Basic frontend library
