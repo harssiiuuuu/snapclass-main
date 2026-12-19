@@ -8,7 +8,7 @@ pandas
 scikit-learn
 dlib-bin
 git+https://github.com/ageitgey/face_recognition_models  # Face Embeddings / Vectors
-setuptools==80.9.0
+setuptools<70.0.0
 
 supabase   #Database
 bcrypt   #Password hashing
