@@ -11,7 +11,7 @@ git+https://github.com/ageitgey/face_recognition_models  # Face Embeddings / Vec
 setuptools
 
 supabase   #Database
-bcrtyp   #Password hashing
+bcrypt   #Password hashing
 
 segno  #For qr generation
 pillow  #Preprocessing of images
