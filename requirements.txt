@@ -1,3 +1,5 @@
+streamlit #Basic frontend library
+
 # Utilities
 numpy
 pandas
@@ -9,9 +11,10 @@ git+https://github.com/ageitgey/face_recognition_models  # Face Embeddings / Vec
 setuptools
 
 supabase   #Database
-bcrypt   #Password hashing
+bcrtyp   #Password hashing
 
 segno  #For qr generation
 pillow  #Preprocessing of images
 
-streamlit #Basic frontend library
+librosa #Modify audio files
+resemblyzer #audio embeddings
